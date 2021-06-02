@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/lion3sart/Capturavaca.jpg)
+![](https://github.com/patriciomm/IFCD0210/blob/main/Capturavaca.jpg)
